@@ -1,8 +1,4 @@
-Perfect! Since it’s a simple **note-taking app** with **Google Drive cloud sync**, your privacy policy can be very minimal but still compliant. Here’s a ready-to-use template you can host on your website (e.g., `https://yourapp.com/privacy`) or even GitHub Pages:
-
----
-
-# Privacy Policy Template for Your Note App
+# VNote Privacy Policy
 
 **Effective Date:** 2026-01-01
 

@@ -1,17 +1,27 @@
-# Hi, I'm PV=nRT
+# Xyloforge
 
-Backend engineer — Go, distributed systems, cloud-native.
+Backend engineer · Cambodia (UTC+7)
 
-### Stack
+I work mostly in **Go and TypeScript** on payment systems. The interesting part is what happens when something fails halfway: a retry after the money already moved, a duplicate request, a callback that arrives late, a record that has to match at the end of the day.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=go,postgres,redis,rabbitmq,docker,kubernetes,aws,mongodb,linux,vue,nestjs,nodejs&perline=13" />
-</p>
+I also build **test automation where AI agents drive real Android and iOS phones**, and the evaluation that decides whether their results can be trusted.
 
-### Connect
+## What I work on
 
-<p align="left">
-  <a href="https://www.github.com/Xyloforge" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" alt="GitHub" />
-  </a>
-</p>
+- **Payment workflows**: withdrawal and callback handling that tells a failed request apart from a failure *after* the payment was saved, so each one can be retried or escalated correctly.
+- **Business rules under test**: reward and refund logic in Go with regression tests on the edge cases (time windows, tiers, cancellations), so behavior stays the same through a rewrite.
+- **AI evaluation for QA**: scoring agent results against fixed expected answers, flagging results that change between repeat runs, and keeping paid runs inside a budget.
+- **Device scheduling**: sharing a fleet of test phones between evaluation runs and everyday QA jobs without starving either.
+
+## Public work
+
+| Project | What it is |
+| --- | --- |
+| [go-dletter](https://github.com/Xyloforge/go-dletter) | Go library that records failed work to disk and replays it later with backoff and a progress checkpoint |
+| [obsidian-gdrive-sync](https://github.com/Xyloforge/obsidian-gdrive-sync) | Note-vault sync with Google Drive: three-way merge, conflict copies, mass-delete guard, fake-Drive test suite |
+| [claude-game-skills](https://github.com/Xyloforge/claude-game-skills) | Skills for AI coding agents that build browser games: game feel, playtest bots, phone performance checks |
+| [termi](https://github.com/Xyloforge/termi) | Terminal setup (Alacritty, tmux, Zsh) with session checkpoints and recovery |
+
+## Tools I use day to day
+
+Go · TypeScript · Vue · Python · PostgreSQL · Redis · Docker · Flutter
