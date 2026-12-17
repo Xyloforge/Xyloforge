@@ -21,6 +21,8 @@ I also build **test automation where AI agents drive real Android and iOS phones
 | [obsidian-gdrive-sync](https://github.com/Xyloforge/obsidian-gdrive-sync) | Note-vault sync with Google Drive: three-way merge, conflict copies, mass-delete guard, fake-Drive test suite |
 | [claude-game-skills](https://github.com/Xyloforge/claude-game-skills) | Skills for AI coding agents that build browser games: game feel, playtest bots, phone performance checks |
 | [termi](https://github.com/Xyloforge/termi) | Terminal setup (Alacritty, tmux, Zsh) with session checkpoints and recovery |
+| [Poros](https://github.com/Xyloforge/Poros) | Go prototype for UDP rooms, peer discovery and message relay, with loopback tests |
+| [postgres-visualizer](https://github.com/Xyloforge/postgres-visualizer) | Browser tool that turns PostgreSQL DDL into an interactive ER diagram |
 
 ## Tools I use day to day
 
